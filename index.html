@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learn Web Technologies</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>Learn Web Technologies</header>
+  <nav>
+    <a href="html.html">HTML</a>
+    <a href="css.html">CSS</a>
+    <a href="js.html">JavaScript</a>
+    <a href="bootstrap.html">Bootstrap</a>
+    <a href="fullstack.html">Full Stack</a>
+  </nav>
+
+  <div class="container">
+    <section class="grid">
+      <div class="card">
+        <h2><span class="icon">🌐</span>What is Web Development?</h2>
+        <p>Building websites and web apps that people can use in a browser. You’ll combine structure (HTML), style (CSS), and behavior (JS) to make interactive experiences.</p>
+      </div>
+      <div class="card">
+        <h2><span class="icon">🎨</span>Frontend</h2>
+        <p>The part users see and interact with. You’ll work with HTML, CSS, JS and frameworks like React or Vue to make beautiful, responsive UIs.</p>
+        <button class="neon-btn" onclick="location.href='html.html'">Start Frontend</button>
+      </div>
+      <div class="card">
+        <h2><span class="icon">🧠</span>Backend</h2>
+        <p>Logic, APIs, and data happen here. Common stacks include Node.js with Express, Python with Django, and databases like MongoDB or MySQL.</p>
+      </div>
+      <div class="card">
+        <h2><span class="icon">🧩</span>Full Stack</h2>
+        <p>Work across frontend and backend. Understand how the browser, server, and database connect to deliver features end‑to‑end.</p>
+        <button class="neon-btn" onclick="location.href='fullstack.html'">Explore Full Stack</button>
+      </div>
+      <div class="card">
+        <h2><span class="icon">⚡</span>Why Learn Web Tech?</h2>
+        <p>Fast iteration, huge ecosystem, and in‑demand skills. You can ship prototypes in days and scale to millions of users.</p>
+      </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Quick Tips</h2>
+        <ul>
+          <li>Start with semantic HTML.</li>
+          <li>Use CSS Grid/Flexbox for layout.</li>
+          <li>Keep JS small and focused.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Try It</h2>
+        <p id="colorText">Click to change my color.</p>
+        <button id="colorBtn" class="neon-btn">Change Color</button>
+      </div>
+      <div class="card">
+        <h2>Counter Demo</h2>
+        <p>Simple state handled with JS.</p>
+        <div>
+          <button id="minus" class="neon-btn">–</button>
+          <span id="count" style="margin:0 .7rem; font-weight:700;"></span>
+          <button id="plus" class="neon-btn">+</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>© 2025 Learn Web Tech · Dark Theme Edition</footer>
+  <script src="script.js"></script>
+</body>
+</html>

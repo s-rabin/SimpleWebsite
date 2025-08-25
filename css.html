@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learn CSS</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>CSS Basics</header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="html.html">HTML</a>
+    <a href="js.html">JavaScript</a>
+    <a href="bootstrap.html">Bootstrap</a>
+    <a href="fullstack.html">Full Stack</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>What is CSS?</h2>
+      <p>CSS styles your page: colors, spacing, layout, and animations.</p>
+    </div>
+
+    <div class="card">
+      <h2>Selectors & Properties</h2>
+      <pre class="code">/* Select by element, class, id */
+p { color:#cfd8dc; }
+.title { font-weight:700; }
+#hero { padding:2rem; background:#0f0f0f; }</pre>
+    </div>
+
+    <div class="card">
+      <h2>Flexbox</h2>
+      <pre class="code">.row { display:flex; gap:10px; }
+.col { flex:1; background:#151515; padding:10px; border:1px solid #222; }</pre>
+    </div>
+
+    <div class="card">
+      <h2>Grid</h2>
+      <pre class="code">.grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; }
+.box { background:#141414; padding:12px; border:1px solid #262626; }</pre>
+    </div>
+
+    <div class="card">
+      <h2>Styled Button (Neon)</h2>
+      <pre class="code">.neon-btn {
+  background: transparent;
+  border:2px solid #00fff7;
+  color:#00fff7;
+  border-radius:10px;
+}</pre>
+    </div>
+  </div>
+
+  <footer>© 2025 Learn Web Tech · CSS</footer>
+</body>
+</html>

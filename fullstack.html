@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Full Stack</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>Full Stack Development</header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="html.html">HTML</a>
+    <a href="css.html">CSS</a>
+    <a href="js.html">JavaScript</a>
+    <a href="bootstrap.html">Bootstrap</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>Overview</h2>
+      <p><strong>Frontend</strong> handles the user interface, <strong>Backend</strong> runs server logic and APIs, and the <strong>Database</strong> stores data. Full stack engineers connect these parts.</p>
+      <div class="diagram">
+        <div class="node">Frontend (HTML/CSS/JS)</div>
+        <div class="arrow">➜</div>
+        <div class="node">Backend (Node/Express)</div>
+        <div class="arrow">➜</div>
+        <div class="node">Database (Mongo/MySQL)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Node.js + Express (API)</h2>
+      <pre class="code">const express = require('express');
+const app = express();
+app.get('/api/hello', (req, res) =&gt; res.json({msg:'Hello'}));
+app.listen(3000, () =&gt; console.log('Running on http://localhost:3000'));</pre>
+    </div>
+
+    <div class="card">
+      <h2>Database Example (MongoDB)</h2>
+      <pre class="code">const { MongoClient } = require('mongodb');
+const client = new MongoClient('mongodb://localhost:27017');
+await client.connect();
+const db = client.db('demo');
+await db.collection('users').insertOne({ name: 'Ada' });</pre>
+    </div>
+  </div>
+
+  <footer>© 2025 Learn Web Tech · Full Stack</footer>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learn JavaScript</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>JavaScript Basics</header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="html.html">HTML</a>
+    <a href="css.html">CSS</a>
+    <a href="bootstrap.html">Bootstrap</a>
+    <a href="fullstack.html">Full Stack</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>What is JavaScript?</h2>
+      <p>JS adds behavior to your pages: responding to clicks, validating forms, fetching data, and updating the DOM instantly.</p>
+      <button id="expBtn" class="neon-btn">Explain with JS</button>
+      <p id="jsExplain" class="kicker"></p>
+    </div>
+
+    <div class="card">
+      <h2>Interactive Examples</h2>
+      <p id="colorText">Click to change my color.</p>
+      <button id="colorBtn" class="neon-btn">Change Color</button>
+      <div style="margin-top:.7rem">
+        <button id="minus" class="neon-btn">–</button>
+        <span id="count" style="margin:0 .7rem; font-weight:700;"></span>
+        <button id="plus" class="neon-btn">+</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Sign Up Form (Validation)</h2>
+      <form id="signupForm" novalidate>
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="e.g., coder123"/>
+          <span id="usernameError" class="error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com"/>
+          <span id="emailError" class="error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Min 8 chars, A‑z, 0‑9, symbol"/>
+          <span id="passwordError" class="error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="confirm">Confirm Password</label>
+          <input type="password" id="confirm" placeholder="Re-enter password"/>
+          <span id="confirmError" class="error"></span>
+        </div>
+
+        <button type="submit" class="neon-btn">Create Account</button>
+        <div id="formBanner" class="success-banner"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer>© 2025 Learn Web Tech · JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
