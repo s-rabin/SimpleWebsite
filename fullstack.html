@@ -15,37 +15,105 @@
     <a href="js.html">JavaScript</a>
     <a href="bootstrap.html">Bootstrap</a>
   </nav>
+  <h1>Full Stack Development</h1>
+  <p>
+    Full Stack Development refers to building both the <b>front-end</b> (what users see) 
+    and the <b>back-end</b> (server logic and database). A full stack developer can work
+    on all layers of a web application: 
+    <ul>
+      <li><b>Front-End:</b> HTML, CSS, Bootstrap, JavaScript</li>
+      <li><b>Back-End:</b> PHP</li>
+      <li><b>Database:</b> MySQL</li>
+    </ul>
+  </p>
 
-  <div class="container">
-    <div class="card">
-      <h2>Overview</h2>
-      <p><strong>Frontend</strong> handles the user interface, <strong>Backend</strong> runs server logic and APIs, and the <strong>Database</strong> stores data. Full stack engineers connect these parts.</p>
-      <div class="diagram">
-        <div class="node">Frontend (HTML/CSS/JS)</div>
-        <div class="arrow">➜</div>
-        <div class="node">Backend (Node/Express)</div>
-        <div class="arrow">➜</div>
-        <div class="node">Database (Mongo/MySQL)</div>
-      </div>
-    </div>
+  <!-- FRONT-END SECTION -->
+  <h2>Front-End Example (HTML + CSS + Bootstrap + JavaScript)</h2>
+  <p>
+    Below is a simple HTML form styled with Bootstrap. This form collects a user's name and email. 
+    JavaScript can be used to validate the inputs before sending them to the server.
+  </p>
 
-    <div class="card">
-      <h2>Node.js + Express (API)</h2>
-      <pre class="code">const express = require('express');
-const app = express();
-app.get('/api/hello', (req, res) =&gt; res.json({msg:'Hello'}));
-app.listen(3000, () =&gt; console.log('Running on http://localhost:3000'));</pre>
-    </div>
+  <pre><code>
+  <!-- HTML form -->
+  &lt;form action="process.php" method="POST" class="p-3 border rounded"&gt;
+    &lt;label&gt;Name:&lt;/label&gt;
+    &lt;input type="text" name="name" class="form-control" required&gt;
 
-    <div class="card">
-      <h2>Database Example (MongoDB)</h2>
-      <pre class="code">const { MongoClient } = require('mongodb');
-const client = new MongoClient('mongodb://localhost:27017');
-await client.connect();
-const db = client.db('demo');
-await db.collection('users').insertOne({ name: 'Ada' });</pre>
-    </div>
-  </div>
+    &lt;label&gt;Email:&lt;/label&gt;
+    &lt;input type="email" name="email" class="form-control" required&gt;
+
+    &lt;button type="submit" class="btn btn-primary mt-2"&gt;Submit&lt;/button&gt;
+  &lt;/form&gt;
+
+  <!-- JavaScript Example -->
+  &lt;script&gt;
+    // Simple validation example
+    function validateForm() {
+      let email = document.querySelector("input[name='email']").value;
+      if (!email.includes("@")) {
+        alert("Please enter a valid email");
+        return false;
+      }
+      return true;
+    }
+  &lt;/script&gt;
+  </code></pre>
+
+  <!-- BACK-END SECTION -->
+  <h2>Back-End Example (PHP)</h2>
+  <p>
+    The form data above will be sent to a PHP script on the server. 
+    PHP processes the form inputs and can store them in a database.
+  </p>
+
+  <pre><code>
+  &lt;?php
+  // process.php
+  // Collect form data
+  $name = $_POST['name'];
+  $email = $_POST['email'];
+
+  echo "Hello, " . $name . "! Your email is " . $email;
+  ?&gt;
+  </code></pre>
+
+  <!-- DATABASE SECTION -->
+  <h2>Database Example (PHP + MySQL)</h2>
+  <p>
+    To store user data, PHP can connect to a MySQL database. Below is an example connection and insert query.
+  </p>
+
+  <pre><code>
+  &lt;?php
+  // Database connection
+  $conn = new mysqli("localhost", "root", "", "mydatabase");
+
+  if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+  }
+
+  // Insert data into table 'users'
+  $sql = "INSERT INTO users (name, email) VALUES ('$name', '$email')";
+  if ($conn->query($sql) === TRUE) {
+    echo "New record created successfully!";
+  } else {
+    echo "Error: " . $sql . "&lt;br&gt;" . $conn->error;
+  }
+
+  $conn->close();
+  ?&gt;
+  </code></pre>
+
+  <!-- SUMMARY -->
+  <h2>How it Works Together</h2>
+  <p>
+    1. The user fills out the <b>HTML form</b> styled with <b>CSS/Bootstrap</b>.<br>
+    2. <b>JavaScript</b> validates the form before submission.<br>
+    3. The form data is sent to the server where <b>PHP</b> processes it.<br>
+    4. PHP then interacts with a <b>MySQL database</b> to store or retrieve data.<br>
+    5. The server responds back, and the user sees the result in their browser.
+  </p>
 
   <footer>© 2025 Learn Web Tech · Full Stack</footer>
 </body>
